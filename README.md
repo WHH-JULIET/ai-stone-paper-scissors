@@ -4,6 +4,16 @@ Real-time hand gesture Stone Paper Scissors game powered by MediaPipe HandLandma
 
 ## Quick Start
 
+Clone The Repository 
+```bash
+git clone https://github.com/WHH-JULIET/ai-stone-paper-scissors
+
+cd ai-stone-paper-scissors
+
+```
+
+Install Dependencies 
+
 ```bash
 npm install
 npm run dev
