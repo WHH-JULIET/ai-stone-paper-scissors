@@ -1,4 +1,5 @@
-# AI Stone Paper Scissors
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=AI%20Stone%20Paper%20Scissors%20Game&fontSize=45&animation=twinkling" alt="Banner" />
 
 Real-time hand gesture Stone Paper Scissors game powered by MediaPipe HandLandmarker, React 19, Three.js, and Framer Motion.
 
